@@ -1,0 +1,18 @@
+{
+    "id": 153950719,
+    "name": "Reduction",
+    "author": "BadBurd",
+    "creators": ["BadBurd"],
+    "verifier": "BadBurd",
+    "verification": "https://youtu.be/viOIF6osdEA",
+    "percentToQualify": "100",
+    "password": "Free To Copy",
+    "records": [
+                                                          {
+            "user": "Girg",
+            "link": "https://youtu.be/nL2v44z7pI8",
+            "percent": 100,
+            "hz": 480
+                                }
+  ]
+}
